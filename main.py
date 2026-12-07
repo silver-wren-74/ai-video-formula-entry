@@ -20,9 +20,9 @@ ENTRY = (
     "chime S2-S3. Music: solo piano, swell S2, warm strings S3.\n"
     "[FLOW] 1 lock sheet+seed+ref+voice 2 still/scene 3 animate 4 voice+SFX+music "
     "5 grade+export.\n"
-    "[SCENES] S1 Milo walks in rain, lantern dark, rain loop, slow push-in. "
-    "S2 lantern glows gold, rain turns to sparkles, piano swells. "
-    "S3 Milo shares umbrella, two friends join, meow+chime, strings rise.\n"
+    "[SCENES] S1 (8s) Milo walks in rain, lantern dark, rain loop, slow push-in. "
+    "S2 (8s) lantern glows gold, rain turns to sparkles, piano swells. "
+    "S3 (8s) Milo shares umbrella, two friends join, meow+chime, strings rise.\n"
     "[CARRY] Same seed, ref, voice, LUT, 24fps in every scene."
 )
 
